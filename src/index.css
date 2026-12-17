@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@import "@fontsource-variable/geist";
+@import "@fontsource/great-vibes/400.css";
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/500.css";
+@import "@fontsource/cormorant-garamond/600.css";
+@import "@fontsource/cormorant-garamond/400-italic.css";
+@import "@fontsource/cormorant-garamond/600-italic.css";
+@import "@fontsource/cinzel/400.css";
+@import "@fontsource/cinzel/600.css";
+@import "@fontsource/parisienne/400.css";
+@import "@fontsource/tiro-devanagari-hindi/400.css";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #141414;
+  --color-muted: #6b6b6b;
+  --color-live: #e5484d;
+  --radius-frame: 36px;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+body {
+  margin: 0;
+  background: #fbf4f1;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+
+/* ---- invitation tokens (taken from the reference's computed styles) ---- */
+.invite-root {
+  --inv-script: "Great Vibes", cursive;
+  --inv-serif: "Cormorant Garamond", serif;
+  --inv-label: "Cinzel", serif;
+  --inv-accent: #9a1d45;
+  --font-deva: "Tiro Devanagari Hindi", serif;
+  --font-parisienne: "Parisienne";
+  --font-cormorant: "Cormorant Garamond";
+  background: #fbf4f1;
+  color: #36101c;
+}
+.invite-root .opacity-70 {
+  opacity: 0.95 !important;
+}
+.invite-root .opacity-80 {
+  opacity: 1 !important;
+}
+.inv-script {
+  font-family: var(--inv-script);
+  font-weight: 400;
+  text-wrap: balance;
+}
+.inv-serif {
+  font-family: var(--inv-serif);
+  font-variant-numeric: lining-nums;
+  text-wrap: pretty;
+}
+.inv-label {
+  font-family: var(--inv-label);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-wrap: balance;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes eq {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
